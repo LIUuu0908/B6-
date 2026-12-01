@@ -268,11 +268,11 @@ body.night #cpDial .face{stroke:#F2E3B6}
 /* 农具箱：脱离罗盘，悬浮在罗盘上方最右侧；随状态弹出对应农具 + 常驻【清】 */
 #cpdock{position:fixed;right:3.2vw;bottom:206px;z-index:71;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
 /* 档案入口：左下正圆钮（与右上图标同风格）+ 线框弹出层 */
-#archbtn{position:fixed;left:3.2vw;bottom:16px;z-index:71;width:46px;height:46px;border:1.5px solid var(--ink);border-radius:50%;
+#archbtn{position:fixed;left:3.2vw;bottom:20px;z-index:71;width:46px;height:46px;border:1.5px solid var(--ink);border-radius:50%;
   display:flex;align-items:center;justify-content:center;background:transparent;transition:transform .18s var(--ease),background .18s;padding:0}
 #archbtn img{width:30px;height:26px;object-fit:contain;filter:drop-shadow(1px 1.5px 0 var(--sh))}
 #archbtn:hover{transform:scale(1.08)}
-#archpop{position:fixed;left:3.2vw;bottom:74px;z-index:71;display:none;flex-direction:column;gap:8px}
+#archpop{position:fixed;left:3.2vw;bottom:78px;z-index:71;display:none;flex-direction:column;gap:8px}
 #archpop.on{display:flex;animation:pop .25s var(--ease)}
 #archpop button{display:flex;align-items:center;gap:12px;border:1px solid var(--ink);background:var(--bg);padding:7px 18px 7px 9px;text-align:left;transition:.15s}
 #archpop button:hover{background:var(--ink)}
