@@ -757,6 +757,8 @@ body.incat,body.incat *{cursor:auto!important}
   .expo-bar h1{font-size:24px}
   #expo .expo-bar{gap:10px;padding:12px 16px}
 }
+/* ── 隐藏托管平台注入的品牌角标 ── */
+.kimi-brand-container{display:none!important}
 </style>
 </head>
 <body class="pre ">
@@ -2972,6 +2974,12 @@ wall.addEventListener('click',e=>{
 });
 document.getElementById('iskip').addEventListener('click',e=>{e.stopPropagation();enter(null);});
 })();
+</script>
+<script>
+/* 移除托管平台注入的品牌角标（注入时机晚于本脚本，故用观察器兜底） */
+(function(){const kill=()=>{document.querySelectorAll('.kimi-brand-container').forEach(e=>e.remove())};
+  if(document.readyState==='loading') addEventListener('DOMContentLoaded',kill); else kill();
+  new MutationObserver(kill).observe(document.documentElement,{childList:true,subtree:true});})();
 </script>
 </body>
 </html>
