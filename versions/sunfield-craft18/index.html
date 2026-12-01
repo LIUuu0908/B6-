@@ -708,6 +708,55 @@ body.incat,body.incat *{cursor:auto!important}
   #tagpanel{left:0;bottom:200px;top:auto;transform:none}
   #compass{transform:scale(.78);transform-origin:bottom right}
 }
+
+/* ── 手机端适配（≤760px）：标题不折行、罗盘农具缩小、档案卡全屏、说明书收窄 ── */
+@media (max-width:760px){
+  header{padding:12px 14px 8px;gap:6px}
+  .brand h1.lishu{font-size:22px;white-space:nowrap;letter-spacing:.06em}
+  nav{gap:6px}
+  .navico{width:32px;height:32px}
+  .navico svg{width:15px;height:15px}
+  .zoom{padding:2px 6px;font-size:10px;margin-left:2px}
+  .zoom b{min-width:30px}
+  .zoom button{width:18px;height:18px;font-size:12px}
+  /* 开屏：提示语与跳过按钮错开，避免重叠 */
+  #ihint{font-size:11px;letter-spacing:.18em;white-space:normal;width:82vw;text-align:center;line-height:2.1;bottom:12vh}
+  #iskip{bottom:4.5vh;right:50%;transform:translateX(50%)}
+  /* 罗盘与农具架整体缩小 */
+  #compass{transform:scale(.56);transform-origin:bottom right}
+  #cpdock{right:14px;bottom:118px;gap:6px}
+  .cp-tool{width:34px;height:34px;font-size:9px}
+  /* 左下入口 */
+  #archbtn{left:14px;bottom:20px;width:42px;height:42px}
+  #archpop{left:14px;bottom:72px}
+  #archpop button{padding:6px 14px 6px 8px}
+  /* 分屏档案阅读器：手机整屏展示，隐藏拖拽分栏条 */
+  #spLeft{width:100%;border-right:none;box-shadow:none}
+  #spBar{left:auto;right:10px;top:10px;bottom:auto;width:46px;height:46px;cursor:default}
+  #spBar::before{display:none}
+  #spDetail{padding:26px 20px 16px}
+  #spThumbs{height:78px}
+  #spThTrack img{height:50px}
+  /* 翻读悬浮卡：改单列 */
+  #flipcard{padding:3vh 4vw}
+  #fcpanel{grid-template-columns:1fr;padding:26px 20px 104px;gap:20px;max-height:92vh}
+  #fcvisual{min-height:190px;padding:14px}
+  #fcvisual img{max-height:34vh}
+  #fctray{width:70px;height:70px;bottom:14px}
+  /* 说明书 / 弹层：收窄内边距 */
+  .sheet{padding:4vh 5vw}
+  .sheet .panel{padding:30px 22px}
+  .sheet h2{font-size:25px}
+  .sheet p{font-size:14px}
+  /* 分类面板 */
+  #tagpanel{right:12px;left:auto;bottom:auto;top:64px;transform:none;max-width:64vw}
+  /* 收束水印 */
+  #gatherstat b{font-size:24px;letter-spacing:.22em}
+  #gatherstat span{font-size:13px;letter-spacing:.22em}
+  /* 展览现场 */
+  .expo-bar h1{font-size:24px}
+  #expo .expo-bar{gap:10px;padding:12px 16px}
+}
 </style>
 </head>
 <body class="pre ">
